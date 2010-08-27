@@ -1,14 +1,16 @@
 ## Path problem
-I've experienced some issues when I try to add links to my posts or images, it is now clear to me that if you are linking for <happypeter.github.com>
-you can use things like `/images/xx.png` or `<a href="{{ post.url }}">`, but if you are doing the same for GitBeijing(or hen), you will have relative position in mind.
+I've experienced some issues when I try to add links to my posts or images, it
+is now clear to me that if you are linking for `happypeter.github.com` you can
+use things like `/images/xx.png` or `<a href="{{ post.url }}">`, but if you
+are doing the same for GitBeijing(or hen), you will nedd to have relative
+position in mind.
 
-Let's take `GitBeijing/index.markdown` for example:
-`src='images/people.png'` should be used rather than `src='/images/people.png'`
-`<a href="{{ post.url }}">` won't work, instead you shoud use `<a href="/GitBeijing{{ post.url }}">`
+Let's take `GitBeijing/index.markdown` for example: `src='images/people.png'`
+should be used rather than `src='/images/people.png'` `<a href="{{ post.url
+}}">` won't work, instead you shoud use `<a href="/GitBeijing{{ post.url }}">`
 
-NOTE: maybe I should use
-    `category.post.url`
-    because `GitBeijing{{post.url}}` feels dirty. but it works now, no need to fix :)
+NOTE: maybe I should use `category.post.url` because `GitBeijing{{post.url}}`
+feels dirty. but it works now, no need to fix :)
 
 ##  index
  in order to use this:
