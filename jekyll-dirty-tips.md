@@ -1,19 +1,21 @@
-## the problems
+## Path problem
+I've experienced some issues when I try to add links to my posts or images, it is now clear to me that if you are linking for <happypeter.github.com>
+you can use things like `/images/xx.png` or `<a href="{{ post.url }}">`, but if you are doing the same for GitBeijing(or hen), you will have relative position in mind.
 
-jekyll links my post to  
+Let's take `GitBeijing/index.markdown` for example:
+`src='images/people.png'` should be used rather than `src='/images/people.png'`
+`<a href="{{ post.url }}">` won't work, instead you shoud use `<a href="/GitBeijing{{ post.url }}">`
 
-http://happypeter.github.com/peter-first-post.html
-
-while my pages are acctuall under `hen`
-
-http://happypeter.github.com/hen/peter-first-post.html
+NOTE: maybe I should use
+    `category.post.url`
+    because `GitBeijing{{post.url}}` feels dirty. but it works now, no need to fix :)
 
 ##  index
  in order to use this:
 
     <ul class="posts">
     {% for post in site.posts %}
-    <li><span>{{ post.date | date_to_string }}</span> &raquo; <a href="/GitBeijing{{ post.url }}">{{ post.title }}</    a></li>
+    <li><span>{{ post.date | date_to_string }}</span> » <a href="/GitBeijing{{ post.url }}">{{ post.title }}</    a></li>
     {% endfor %}
 
 I have to name `index.markdown`, `index.md` or `index.html` won't work.(It seemed to me, not sure about this)
