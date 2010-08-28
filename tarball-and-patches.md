@@ -1,2 +1,8 @@
-[how to think like git](http://gitref.org/)
-after reading this I start to understand why kernel project use tarballs and patches for the fist ten years of kernel maintenance, and why linus said: it is a much superior scm than CVS is. 
+Here goes Scott's inspiring post: [how to think like git](http://gitref.org/)
+
+after reading this I start to understand why kernel project use tarballs and
+patches for the fist ten years of kernel maintenance, and why linus said: it
+is a much superior scm than CVS is. 
+
+Git does things better by basically following the tarballs-and-patches model
+and automate it in a nice way.
