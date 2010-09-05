@@ -1,3 +1,14 @@
+## {{ page.title}} issue
+
+for a post page given the name like `2010-8-26-letter-to-Hanchong.md`
+`{{ page.title}}` has its default value, but for pages like `index.markdown`
+you need to have 'title' in the headers:
+
+    ---
+    layout: post
+    title: What I Do
+    ---
+
 ## Path problem
 I've experienced some issues when I try to add links to my posts or images, it
 is now clear to me that if you are linking for `happypeter.github.com` you can
