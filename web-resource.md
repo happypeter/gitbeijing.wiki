@@ -14,4 +14,6 @@ I am using his <http://github.com/tpope/vim-markdown>
 he use jekyll and has [a wiki](http://www.tychoish.com/wikish/)
 on his website, I think he use ikiwiki to power this
 
+his insight on wiki is really inspiring
+(http://cyborginstitute.com/wiki/)
 [       Git For Writers](http://www.tychoish.com/wikish/git-writing/)
