@@ -1,3 +1,20 @@
+## link to a .md page
+if you want to have link to a .md page
+you need to have
+
+[link](link.html)
+
+and for me I had these issues
+
+- I had a `link.md`, won't work
+- rename it into `link.markdown`, the link failed still
+- have 
+
+        ---
+        layout: post
+        ---
+
+  added to the `link.markdown`, now link worked
 ## {{ page.title}} issue
 
 for a post page given the name like `2010-8-26-letter-to-Hanchong.md`
