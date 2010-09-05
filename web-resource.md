@@ -9,4 +9,9 @@ expert on vim and git
 
 I am using his <http://github.com/tpope/vim-markdown>
 
+[tychoish](http://www.tychoish.com)
+====
+he use jekyll and has [a wiki](http://www.tychoish.com/wikish/)
+on his website, I think he use ikiwiki to power this
+
 [       Git For Writers](http://www.tychoish.com/wikish/git-writing/)
