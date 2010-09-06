@@ -10,7 +10,7 @@ Go to [[site-FAQ]] to know more about
 [GitBeijing](http://happypeter.github.com/GitBeijing/index.html)
 
 Or, post your [[questions]], help improve this wiki by answering these
-questions, or tweaking any page here. Or your modification will be available
+questions, tweaking any page. Your modification will be available
 in this repo:
 
      git clone git://github.com/happypeter/GitBeijing.wiki.git
