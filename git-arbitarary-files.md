@@ -1,0 +1,1 @@
+however, let Git produce with equal efficiency a single history showing the changes to an arbitrary set of files. For example, a subdirectory of the source tree plus an associated global header file is a very common case.  ---[wikipedia](http://en.wikipedia.org/wiki/Git_%28software%29)
