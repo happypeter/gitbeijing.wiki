@@ -4,3 +4,13 @@
    2. Use `git revert $commit` to revert that particular commit.
 
 ### git-clone --depth
+
+### give all file names in a repo
+    
+    git log --all --pretty=format:  --name-only | sort -u
+
+    
+### git-rebase
+
+    git rebase -i HEAD^^
+    
