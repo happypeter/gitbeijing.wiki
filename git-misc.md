@@ -23,3 +23,5 @@
     lot easier to read.
 
 ### rebase with a remote branch
+
+git rebase git@github.com:happypeter/GitBeijing.wiki.git master
