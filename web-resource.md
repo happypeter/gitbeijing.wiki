@@ -1,3 +1,7 @@
+### git history---three parents
+<http://article.gmane.org/gmane.comp.version-control.git/19620>
+
+### gitfu
 <http://gitfu.wordpress.com/>
 
 
