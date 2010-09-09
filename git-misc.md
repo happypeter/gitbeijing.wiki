@@ -22,4 +22,4 @@
     development history), it does have huge advantages, and it makes history a 
     lot easier to read.
 
-
+### rebase with a remote branch
