@@ -81,17 +81,17 @@ nice and simple fast-forward merging, as it should.
     git rebase git@github.com:happypeter/GitBeijing.wiki.git master
 
 gave me shit, so when my `GitBeijing.wiki` has both local and remote change, I
-change not rebase my local branch onto the remote one(while I believe I should
+can not rebase my local branch onto the remote one(while I believe I should
 be able to, but how?).  so what I actually did is:
 
     cd GitBeijing.wiki/
-    git checkout -b tmp master
+    git checkout -b tmp 
     git checkout master
-    git throwh ##throw all local commits that is diff from remote
+    git throwh ##throw all local commits that is diff from remote master
     git pull
     git checkout tmp
     git rebase master ## here I had some confilcts but simply reloved it and
-                     ## "git rebase --continue" will do
+                      ## "git rebase --continue" will do
     git checkout master
     git merge tmp
     git push 
