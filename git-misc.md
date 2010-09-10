@@ -9,3 +9,7 @@
     
     git log --all --pretty=format:  --name-only | sort -u
 
+### git mergetool
+
+_meld_ looks better than _vimdiff_
+
