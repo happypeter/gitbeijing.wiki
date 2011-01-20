@@ -106,3 +106,4 @@ checked git-clone manpage, but got no direct answer, and what I did was:
         peter@vostro:~/gitbro$ 
 
 4.  done.
+
