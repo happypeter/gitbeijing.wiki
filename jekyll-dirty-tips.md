@@ -49,3 +49,8 @@ feels dirty. but it works now, no need to fix :)
     {% endfor %}
 
 I have to name `index.markdown`, `index.md` or `index.html` won't work.(It seemed to me, not sure about this)
+
+## get all branches
+when you clone a repo, you only see the master branch, so `git branch` only
+shows one branch, now, if you want to get another branch, you use `git branch
+-r` and `git clone TheRemoteBranchYouSeeIntheAboveOutPut`
