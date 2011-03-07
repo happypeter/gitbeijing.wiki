@@ -15,3 +15,9 @@ So, I am done with the branch Creation.
     vim index.html
     git add .
     git push ## no need to specify branch
+
+## what to do after a reclone
+
+    git clone ... # now run 'git br', you can not find 'gh-pages'
+    git check origin/gh-pages -b gh-pages
+    # now you have it
