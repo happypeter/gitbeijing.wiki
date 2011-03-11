@@ -1,18 +1,19 @@
-[user]
-    name = Peter Wang
-    email = happypeter1983@gmail.com
 
-[color]
-    ui = auto
+    [user]
+        name = Peter Wang
+        email = happypeter1983@gmail.com
 
-[core]
-    editor = vim
-    pager = less –FXRS
+    [color]
+        ui = auto
 
-[alias]
-    st = status
-    co = checkout
-    ci = commit -a -v
-    br = branch
-    bl = blame
+    [core]
+        editor = vim
+        pager = less –FXRS
+
+    [alias]
+        st = status
+        co = checkout
+        ci = commit -a -v
+        br = branch
+        bl = blame
 
