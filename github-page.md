@@ -1,6 +1,6 @@
-# How to creat github pages
+# How to create github pages
 
-##  Creat a empty branch named gh-pages 
+##  Create a empty branch named gh-pages 
 
     git symbolic-ref HEAD refs/heads/gh-pages
     git rm --cached -r .
@@ -10,7 +10,7 @@
 
 So, I am done with the branch Creation.
 
-## now just do the job
+## now do the job
 
     vim index.html
     git add .
