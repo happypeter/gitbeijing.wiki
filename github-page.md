@@ -1,4 +1,4 @@
-# How to create github pages
+# How to create _github pages_(for a project)
 
 ##  Create a empty branch named gh-pages 
 
@@ -8,13 +8,14 @@
     rm .gitignore
     git commit --allow-empty -m "init commit empty branch"
 
-So, I am done with the branch Creation.
+Done with the branch Creation.
 
 ## now do the job
 
     vim index.html
     git add .
-    git push ## no need to specify branch
+    git push # or `git push origin gh-pages`
+
 
 ## what to do after a reclone
 
