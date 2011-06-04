@@ -61,32 +61,36 @@ but I hated all the old stuff, how can I delete it on remote site?
 Now the only way I know is to delete the whole git repo on the server, and
 push the local repo(without the branch *website*) to the server
 
-this is simplely done by git push =git push= =origin website=
+this is simplely done by 
 
-## how to clone the whole repo from server (both branches included)
+    git push origin website
 
-1.  clone the `master` branch, simply run:
+## how to clone the repo with multiple branches
 
-         git clone git@github.com:happypeter/gitbro.git
+clone the repo:
 
-2.  show all the branches:
+    peter@cow:~/xxx$ git clone https://github.com/happypeter/gitbro.git
 
-        peter@vostro:~/gitbro$ git branch -a
-          master
-        * origin/website
-          remotes/origin/HEAD -> origin/master
-          remotes/origin/master
-          remotes/origin/website
+but now we only have one branch locally:
 
-3.  create your local branch
+    peter@cow:~/xxx$ cd gitbro/
+    peter@cow:~/xxx/gitbro$ git br
+    * master
 
-        peter@vostro:~/gitbro$ git checkout -b website remotes/origin/website
-        Branch website set up to track remote branch website from origin.
-        Switched to a new branch 'website'
-        peter@vostro:~/gitbro$ git br
-          master
-        * website
-        peter@vostro:~/gitbro$ 
+see all branches:
 
-4.  done.
+    peter@cow:~/xxx/gitbro$ git br -a
+    * master
+      remotes/origin/HEAD -> origin/master
+      remotes/origin/gh-pages
+      remotes/origin/master
+      remotes/origin/website
 
+if we want to work on `gh-pages`, we need:
+
+    peter@cow:~/xxx/gitbro$ git checkout gh-pages
+    Branch gh-pages set up to track remote branch gh-pages from origin.
+    Switched to a new branch 'gh-pages'
+    peter@cow:~/xxx/gitbro$ git br
+    * gh-pages
+      master
