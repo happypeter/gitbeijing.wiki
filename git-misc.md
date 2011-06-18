@@ -13,3 +13,16 @@
 
 _meld_ looks better than _vimdiff_
 
+
+### create a real tag
+
+Use this command to create the real tag object without signing it
+
+    tag -a v0.1 HEAD
+
+you also need this
+
+    git push --tags
+
+to really push the tag to the remote
+
