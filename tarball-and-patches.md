@@ -7,15 +7,6 @@ is a much superior scm than CVS is.
 Git does things better by basically following the tarballs-and-patches model
 and automate it in a nice way.
 
-
-```c
-#include<stdio.h>gfhgfffffgggg gggg  ggggg ggggderter tre  tre t re t er tre t re t re tre  tre tre ter t re tre t reter 
-int main()
-{
-    printf("hi");
-}
-```
-
 ```ruby
   def foo
     puts 'bar'
