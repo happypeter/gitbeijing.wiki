@@ -8,10 +8,16 @@ Git does things better by basically following the tarballs-and-patches model
 and automate it in a nice way.
 
 
-~~~c
+```c
 #include<stdio.h>
 int main()
 {
     printf("hi");
 }
-~~~
+```
+
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
