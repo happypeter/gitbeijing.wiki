@@ -6,3 +6,12 @@ is a much superior scm than CVS is.
 
 Git does things better by basically following the tarballs-and-patches model
 and automate it in a nice way.
+
+
+~~~c
+#include<stdio.h>
+int main()
+{
+    printf("hi");
+}
+~~~
