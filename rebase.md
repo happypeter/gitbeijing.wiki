@@ -1,3 +1,31 @@
+git diff --word-diff
+
+"git add -p" awesome, I can amost say good by to my "git add .". BUT, if I have a new file, "git add -p" won't track it, while "git add ." will.
+and the options you get as "-p" prompts, are very useful, especially "e"(edit)
+
+"git checkout -p" --rocks
+
+"git pull --rebase" 
+git config branch.master.rebase true
+git config --global branch.autosetuprebase always 
+
+http://v.youku.com/v_show/id_XMzYyMDQyNTIw.html 
+
+there is a awesome workflow here:
+
+first I do a lot of radome commits on a topic branch,
+the
+
+    git reset agoodcommit
+
+now
+
+    git add -p # get a series of patches as idea1
+    git add -p # again, get idea2
+
+then
+    git cherry-pick xxxx
+
 ## rebase -i
 so at the very beginning, we only have one branch named master	
 
