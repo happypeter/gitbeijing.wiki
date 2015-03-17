@@ -8,6 +8,7 @@
 未来可能会增加章节，所以每一个页面没有给出序号，例如 http://happypeter.github.io/gitbeijing/introduction.html ，防止破坏已有链接。 章节的顺序在 toc 中体现。
 
   - 这次一定不是只有实际操作的，一定要有图示，文字中以图示原理为主，视频中先原理后操作
+  - 前面录的 sublime 和 Rails 视频都在 imooc 被冠以“听不懂”的美名，所以 git 这里前半部分一定不上命令行
   - 看起来要赏心悦目：http://s3.amazonaws.com/chacon/git-talk.pdf
   - 可以以一个类似实际的小项目为例子，一步步的展示清楚各个功能到底能够对于项目开发起到怎样的帮助
 
